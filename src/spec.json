@@ -1,0 +1,293 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici, con andamento, confronto tra sedi e rilevazioni da verificare. Dati di esempio inventati.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Consumi aggregati per mese e per edificio, con indicatori e dati pronti per visualizzare un grafico mensile.",
+      "metrics": [
+        {
+          "label": "Consumo del mese",
+          "value": "8.420 kWh"
+        },
+        {
+          "label": "Variazione mensile",
+          "value": "−4,8%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Rilevazioni registrate",
+          "value": "24"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Edificio",
+        "Consumo",
+        "Variazione",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "01/03/2026",
+          "Palazzo Lumo",
+          "1.240 kWh",
+          "−3,2%",
+          "Regolare"
+        ],
+        [
+          "01/03/2026",
+          "Scuola Vela",
+          "2.180 kWh",
+          "−5,1%",
+          "Regolare"
+        ],
+        [
+          "01/03/2026",
+          "Centro Nubi",
+          "860 kWh",
+          "+1,4%",
+          "Da verificare"
+        ],
+        [
+          "01/03/2026",
+          "Biblioteca Sorgente",
+          "740 kWh",
+          "−2,7%",
+          "Regolare"
+        ],
+        [
+          "01/03/2026",
+          "Palestra Brinello",
+          "1.120 kWh",
+          "−6,0%",
+          "Regolare"
+        ],
+        [
+          "01/03/2026",
+          "Sala Civica Orma",
+          "530 kWh",
+          "+3,8%",
+          "Da verificare"
+        ],
+        [
+          "01/03/2026",
+          "Archivio Miraluna",
+          "410 kWh",
+          "−1,9%",
+          "Regolare"
+        ],
+        [
+          "01/03/2026",
+          "Nido Girasole",
+          "1.340 kWh",
+          "−7,3%",
+          "Regolare"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Edificio",
+        "Consumo",
+        "Variazione",
+        "Esito"
+      ]
+    },
+    {
+      "id": "confronto-edifici",
+      "title": "Confronto edifici",
+      "description": "Riepilogo dei consumi per sede, utile a individuare gli edifici con valori elevati o scostamenti ricorrenti.",
+      "metrics": [
+        {
+          "label": "Consumo complessivo",
+          "value": "72.680 kWh"
+        },
+        {
+          "label": "Consumo medio per edificio",
+          "value": "9.085 kWh"
+        },
+        {
+          "label": "Edifici sopra soglia",
+          "value": "2"
+        },
+        {
+          "label": "Edifici in regola",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Consumo annuale",
+        "Soglia",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "10.820 kWh",
+          "12.000 kWh",
+          "Regolare"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "18.640 kWh",
+          "20.000 kWh",
+          "Regolare"
+        ],
+        [
+          "Centro Nubi",
+          "Servizi",
+          "8.910 kWh",
+          "8.500 kWh",
+          "Da verificare"
+        ],
+        [
+          "Biblioteca Sorgente",
+          "Cultura",
+          "6.720 kWh",
+          "7.500 kWh",
+          "Regolare"
+        ],
+        [
+          "Palestra Brinello",
+          "Sport",
+          "11.480 kWh",
+          "10.500 kWh",
+          "Da verificare"
+        ],
+        [
+          "Sala Civica Orma",
+          "Cultura",
+          "5.640 kWh",
+          "6.500 kWh",
+          "Regolare"
+        ],
+        [
+          "Archivio Miraluna",
+          "Uffici",
+          "4.890 kWh",
+          "5.500 kWh",
+          "Regolare"
+        ],
+        [
+          "Nido Girasole",
+          "Istruzione",
+          "5.580 kWh",
+          "6.000 kWh",
+          "Regolare"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Consumo annuale",
+        "Soglia",
+        "Esito"
+      ]
+    },
+    {
+      "id": "rilevazioni-recenti",
+      "title": "Rilevazioni recenti",
+      "description": "Elenco delle ultime letture, con periodo di riferimento e stato del controllo dei dati.",
+      "metrics": [
+        {
+          "label": "Rilevazioni del mese",
+          "value": "24"
+        },
+        {
+          "label": "Da verificare",
+          "value": "3"
+        },
+        {
+          "label": "Ultimo aggiornamento",
+          "value": "18/03/2026"
+        },
+        {
+          "label": "Edifici senza anomalie",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Edificio",
+        "Periodo",
+        "Consumo",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "18/03/2026",
+          "Palazzo Lumo",
+          "Marzo",
+          "1.240 kWh",
+          "Regolare"
+        ],
+        [
+          "17/03/2026",
+          "Scuola Vela",
+          "Marzo",
+          "2.180 kWh",
+          "Regolare"
+        ],
+        [
+          "16/03/2026",
+          "Centro Nubi",
+          "Marzo",
+          "860 kWh",
+          "Da verificare"
+        ],
+        [
+          "15/03/2026",
+          "Biblioteca Sorgente",
+          "Marzo",
+          "740 kWh",
+          "Regolare"
+        ],
+        [
+          "14/03/2026",
+          "Palestra Brinello",
+          "Marzo",
+          "1.120 kWh",
+          "Regolare"
+        ],
+        [
+          "13/03/2026",
+          "Sala Civica Orma",
+          "Marzo",
+          "530 kWh",
+          "Da verificare"
+        ],
+        [
+          "12/03/2026",
+          "Archivio Miraluna",
+          "Marzo",
+          "410 kWh",
+          "Regolare"
+        ],
+        [
+          "11/03/2026",
+          "Nido Girasole",
+          "Marzo",
+          "1.340 kWh",
+          "Regolare"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Edificio",
+        "Periodo",
+        "Consumo",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
